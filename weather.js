@@ -1,5 +1,3 @@
-const apikey = "bef8b5e67a88de1fcf08b50cf5040687";
-
 const weatherDataEle = document.querySelector(".weather-data");
 const cityNameEle = document.querySelector("#city-name");
 const formEle = document.querySelector("form");
